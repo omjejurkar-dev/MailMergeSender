@@ -1,6 +1,6 @@
 {
  "payload": {
-  "issued": "2026-09-22",
+  "issued": "2026-12-30",
   "users": [
    {
     "h": "b0da9c5a8aac7deffb6926d12b46950118c811ada2357e1c67d99e595317ecc0",
@@ -21,8 +21,12 @@
    {
     "h": "f469bfd260314df6499728564ba6d8c3c9e1568e898fb942daed60477c03e992",
     "exp": ""
+   },
+   {
+    "h": "1af514c70aedfcff1964376b595820b08000dc76616dfaee6a5253971c1eccac",
+    "exp": ""
    }
   ]
  },
- "sig": "IWtiUqNKBt+rPwUlayqX23L4f71JU0AJRYKCqGzX+vMv5CVEKN1QnGCyFWNysBUgtP8KqWh1A3ZEUqCmrqIeAg=="
+ "sig": "9rbSca1tmqJAnAf9Vp6vfRz9g1QSgpn3rvLqdy6kmL3gTsG0pVfRIrLaMWKT/MgDhZLnxqQxOtcetJkA/8uQAg=="
 }
